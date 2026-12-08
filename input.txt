@@ -4,3 +4,4 @@
 5112|557ce368-22da-4c3c-b40d-57d80e8d4253|PBS|CarterMotorsports|CarterMotorsports
 10426|1c531b0d-c4c2-4137-9975-78677dae12ed|PBS|NorthSideMotorsports|northsidemotorsports
 6877|edc56187-4c54-45d7-923d-8306a6bbf095|PowerEQ|ParallelAgPolaris|ParallelAgPolaris
+11823|c723a8eb-512e-42b0-847a-d7ddc8dba03c|Nizex|fundybaytractors|fundybaytractors
