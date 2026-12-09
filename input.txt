@@ -4,3 +4,4 @@
 9440895|58de7041-647c-40ee-998b-038629d10bc8|ARIProfiles\BitDMS|ClaytonMarinaSalesService
 9440853|5a471be5-8cf0-4daf-adb1-0eaa5c7d5b7c|DealerCenter|330Motorsports
 9007824|85cd78a8-a90e-4de5-8bb5-3c05e5eb3d78|DealerVu|GreatOutdoorCenter
+9440043|685b5158-b55e-4352-9c78-fa16c5b7cdce|ARIProfiles\BitDMS|IdahoRecreationSuperstore
