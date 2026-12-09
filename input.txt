@@ -1,7 +1,6 @@
-6225|3a4b2785-4bc4-4f0f-80f0-2c1a5d24fe4a|Everlogic|WhiteSpruceTrailer|whitespruce
-7667|d8dc88fa-b23a-482b-80ac-b3c0fcbd9ff7|Everlogic|BoyerRVSales|boyerrvsales
-8487|a0824f6a-8ff7-411b-83b6-871849e0306e|Everlogic|PJTrailersOntario|PJTrailersOntario
-5112|557ce368-22da-4c3c-b40d-57d80e8d4253|PBS|CarterMotorsports|CarterMotorsports
-10426|1c531b0d-c4c2-4137-9975-78677dae12ed|PBS|NorthSideMotorsports|northsidemotorsports
-6877|edc56187-4c54-45d7-923d-8306a6bbf095|PowerEQ|ParallelAgPolaris|ParallelAgPolaris
-11823|c723a8eb-512e-42b0-847a-d7ddc8dba03c|Nizex|fundybaytractors|fundybaytractors
+9439171|160aefb5-6d1e-4f1c-928e-aedd20658806|BitDMS|BurlesonMarine
+9023982|dbca7762-7117-48c5-b70c-d6b12de744a1|ARIProfiles\BitDMS|111Carts
+9437190|111ad7a9-fac2-41d4-9b28-0989d478930b|ARIProfiles\BitDMS|TejasEquipment
+9440895|58de7041-647c-40ee-998b-038629d10bc8|ARIProfiles\BitDMS|ClaytonMarinaSalesService
+9440853|5a471be5-8cf0-4daf-adb1-0eaa5c7d5b7c|DealerCenter|330Motorsports
+9007824|85cd78a8-a90e-4de5-8bb5-3c05e5eb3d78|DealerVu|GreatOutdoorCenter
