@@ -1,7 +1,6 @@
-9439171|160aefb5-6d1e-4f1c-928e-aedd20658806|BitDMS|BurlesonMarine
-9023982|dbca7762-7117-48c5-b70c-d6b12de744a1|ARIProfiles\BitDMS|111Carts
-9437190|111ad7a9-fac2-41d4-9b28-0989d478930b|ARIProfiles\BitDMS|TejasEquipment
-9440895|58de7041-647c-40ee-998b-038629d10bc8|ARIProfiles\BitDMS|ClaytonMarinaSalesService
-9440853|5a471be5-8cf0-4daf-adb1-0eaa5c7d5b7c|DealerCenter|330Motorsports
-9007824|85cd78a8-a90e-4de5-8bb5-3c05e5eb3d78|DealerVu|GreatOutdoorCenter
-9440043|685b5158-b55e-4352-9c78-fa16c5b7cdce|ARIProfiles\BitDMS|IdahoRecreationSuperstore
+9438274|2cc88a4c-2ac0-4dfa-b6ac-c482b121767d|ARIProfiles\wGet\DX1|NorthStarPolaris
+9435709|5a2c1f92-bba1-4de1-b7e1-b8d7b41507b5|ARIProfiles\wGet\DX1|APowerSportsEquipment
+9010301|ac32edd4-7053-46b8-818e-100b0490cdc6|ARIProfiles\wGet\DX1|OchsPowersportsCapeGiradeau
+9010301|ac32edd4-7053-46b8-818e-100b0490cdc6|ARIProfiles\wGet\DX1|OchsPowersportsPerryville
+9437361|960dd630-7bfa-4701-bd88-e86b6d58a4b3|Everlogic|HaulSupply
+9434687|5f889c52-183c-4c1e-86e4-c4f87fd7e465|ARIProfiles\EverLogic|ChampionTrailers
