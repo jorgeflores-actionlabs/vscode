@@ -1,6 +1,4 @@
-9438274|2cc88a4c-2ac0-4dfa-b6ac-c482b121767d|ARIProfiles\wGet\DX1|NorthStarPolaris
-9435709|5a2c1f92-bba1-4de1-b7e1-b8d7b41507b5|ARIProfiles\wGet\DX1|APowerSportsEquipment
-9010301|ac32edd4-7053-46b8-818e-100b0490cdc6|ARIProfiles\wGet\DX1|OchsPowersportsCapeGiradeau
-9010301|ac32edd4-7053-46b8-818e-100b0490cdc6|ARIProfiles\wGet\DX1|OchsPowersportsPerryville
-9437361|960dd630-7bfa-4701-bd88-e86b6d58a4b3|Everlogic|HaulSupply
-9434687|5f889c52-183c-4c1e-86e4-c4f87fd7e465|ARIProfiles\EverLogic|ChampionTrailers
+9440119|1284e6d0-cad4-4da1-ad2d-44c711d16eff|ARIProfiles\Frazer|BluebonnentTrailersandTrucks
+9438880|8a8cda58-e024-46b8-b72f-5e65f44dbd43|ARIProfiles\Frazer|BKTrailersandRepair
+9438882|c1b082f7-a2de-4e45-b132-f14e84c1b64a|ARIProfiles\PBS|BurinHondaPower
+9012376|71e57989-0927-4792-8e49-33db05388f57|ARIProfiles\PBS|VivaPowersports
