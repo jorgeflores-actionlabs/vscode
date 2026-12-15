@@ -2,3 +2,4 @@
 9438880|8a8cda58-e024-46b8-b72f-5e65f44dbd43|ARIProfiles\Frazer|BKTrailersandRepair
 9438882|c1b082f7-a2de-4e45-b132-f14e84c1b64a|ARIProfiles\PBS|BurinHondaPower
 9012376|71e57989-0927-4792-8e49-33db05388f57|ARIProfiles\PBS|VivaPowersports
+9008672|b5363387-83a2-4f7d-aa91-f203bc6ecafd|WGet\MachineFinder|WestCentralEq
