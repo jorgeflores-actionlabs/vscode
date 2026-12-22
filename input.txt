@@ -3,3 +3,6 @@
 6778|39acb9d3-9ca9-44d9-8a6c-2c05fba7e5be|CDKLightspeed|FredericksburgMotorSports
 5327|782543fa-e226-4d75-8c88-d5c243b8117c|CDKLightspeed|MositesMotorsports
 12304|794a047b-0158-4f96-a83e-3285632529a4|CDKHE|KubotaSaskatoon
+2345|86440331-1578-4c96-a6ff-40f968321be3|CDKLightspeed|CarCorralPolaris
+2345|86440331-1578-4c96-a6ff-40f968321be3|CDKLightspeed|CarCorralPolarisCarmi
+10499|df1ca916-9715-42cd-98a1-a6c0f99c474b|BlackPurl|WardsPowersports
